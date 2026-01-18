@@ -1,0 +1,1 @@
+The primary objective was to Redesign the heavy-chain CDR loops (CDR-H1, CDR-H2, CDR-H3) to create a novel antibody that maintains or improves binding to PD-1 while demonstrating significant sequence novelty.
